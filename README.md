@@ -19,7 +19,7 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 | **GPT Pro 500** | **3466 元 / 月** |
 
 ## 网站预览
-[![ProdClub 官网首页预览](assets/prodclub-homepage.png)](https://prodclub.ai/r/B6Q7U6)
+[![ProdClub 官网首页预览](assets/homepage.png)](https://prodclub.ai/r/B6Q7U6)
 
 ## 充值帮助
 遇到充值问题，可以在 QQ 搜索群号 **329721078** 加入「GPT交流群」。
